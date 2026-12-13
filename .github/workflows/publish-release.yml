@@ -28,7 +28,7 @@ jobs:
           else
             gh release create v2.7.21 ClearWin-Setup-2.7.21.exe update.json telemetry.json --title "ClearWin 2.7.21" --notes-file RELEASE-NOTES-AR.md --latest
           fi
-          gh release view v2.7.21 --json tagName,name,isLatest,isPrerelease,url,assets
+          gh release view v2.7.21 --json tagName,name,isPrerelease,url,assets
       - name: Clean up staging files
         run: |
           git config user.name "github-actions[bot]"
