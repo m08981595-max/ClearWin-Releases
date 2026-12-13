@@ -1,0 +1,12 @@
+{
+  "version": "2.7.21",
+  "channel": "stable",
+  "downloadUrl": "https://github.com/m08981595-max/ClearWin-Releases/releases/download/v2.7.21/ClearWin-Setup-2.7.21.exe",
+  "sha256": "56664a5d46ce2ea86a11762e5fca8e0354d182ff3447f1ddbbae5e621560a746",
+  "size": 6923546,
+  "minSupportedVersion": "2.7.0",
+  "publishedAt": "2026-12-13T16:43:56Z",
+  "changelog": "PresentMon مضمّن جوه المثبّت فمفيش تنزيل وقت التشغيل، وتنظيف جلسات قياس الفريمات العالقة وإعادة محاولة بعد خطأ الموارد، وتسجيل أخطاء القياس في البيانات، وإصلاحات تدقيق الذكاء والأمان، وتغطية سيناريوهات التثبيت والتحديث والصلاحيات والمكتبات قبل النشر.",
+  "signatureAlgorithm": "RSA-PKCS1v15-SHA256",
+  "signature": "m7mHGWkA5vKipxyg533hpz7yGZXO3iYRTOORZ8gGwU187/ybmTMv2XJtQSSQ+fd3Bxvnr08oDo8m/NHc8hKBIklpzwP2MCVuiX/YgtMctv6kiaVwUIGHnz9iFpNJv+eyztsPW1fG81Kz4chp9EQNLKuzBHvMppz44YDFlbP7iL5SaRcoAGnesW8FpesMz1661tZF59tfHcSpMKjXZd76dbl0LwIhdjDIU9II1GplA3VwdUWXZAdeWvHt1a0hm9dobwXIDUCCIztYrdQ3WcL59uHyOerlFeRp/nE2M+0ewwD4wzU7Lhs6/ag1Ktm4CgXcXadkouknMXqo7oZwSokuBm7JOPLJanlKm5Jf8LcsD03O6oL+fUcqEohDllYavpoTsp0rDH+6z7qkjf4Tz0jSgaKXZJ/8SryjZVBHuk+4NZmjnmRogCIFAEsVxW+BWoHWtfGq/15wl25//9x+Q859U9eH7zRqGlmeoYD6GsqKpYr8ccbC7jvw8h1X1XPRlYuL"
+}
